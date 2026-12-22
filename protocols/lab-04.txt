@@ -1,0 +1,42 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.16",
+  "expected": [
+    149360,
+    [
+      114550,
+      149360
+    ]
+  ],
+  "warmup": 200,
+  "limit_p95_ms": 1.0,
+  "rows": [
+    {
+      "run": 1,
+      "count": 5000,
+      "median_ms": 0.0229,
+      "p95_ms": 0.0436,
+      "max_ms": 0.3493,
+      "mismatches": 0,
+      "passed": true
+    },
+    {
+      "run": 2,
+      "count": 5000,
+      "median_ms": 0.0236,
+      "p95_ms": 0.0448,
+      "max_ms": 0.6475,
+      "mismatches": 0,
+      "passed": true
+    },
+    {
+      "run": 3,
+      "count": 5000,
+      "median_ms": 0.0228,
+      "p95_ms": 0.0419,
+      "max_ms": 0.1692,
+      "mismatches": 0,
+      "passed": true
+    }
+  ]
+}

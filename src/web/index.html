@@ -1,0 +1,68 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Расчёт стоимости поездки</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Расчёт стоимости поездки</h1>
+    <p class="intro">Рассчитайте стоимость по учебному тарифу и сравните доступные варианты.</p>
+    <div class="workspace">
+      <form id="trip">
+        <h2>Параметры поездки</h2>
+        <div class="fields">
+          <label>Расстояние туда, км
+            <input id="km" name="km" inputmode="decimal" value="12,5" required>
+          </label>
+          <label>Расстояние обратно, км
+            <input id="back" name="back" inputmode="decimal" value="0" required>
+          </label>
+          <label>Пассажиры, чел.
+            <input id="pax" name="pax" inputmode="numeric" value="3" required>
+          </label>
+          <label>Багаж, мест
+            <input id="bags" name="bags" inputmode="numeric" value="2" required>
+          </label>
+          <label>Ожидание, мин
+            <input id="wait" name="wait" inputmode="numeric" value="6" required>
+          </label>
+          <label>Тариф
+            <select id="mode" name="mode">
+              <option value="taxi">Такси</option>
+              <option value="shuttle">Шаттл</option>
+              <option value="van">Минивэн</option>
+            </select>
+          </label>
+          <label>Канал оформления
+            <select id="channel" name="channel">
+              <option value="desk">Касса</option>
+              <option value="web">Через интернет</option>
+            </select>
+          </label>
+          <label class="check"><input type="checkbox" name="night" id="night"> Ночная поездка</label>
+        </div>
+        <p id="error" class="error" role="alert" hidden></p>
+        <div class="actions">
+          <button type="submit">Рассчитать</button>
+          <button type="reset">Сбросить</button>
+        </div>
+      </form>
+      <section class="summary" aria-label="Результат расчёта" aria-live="polite">
+        <h2>Стоимость поездки</h2>
+        <p id="empty">Сумма появится после расчёта.</p>
+        <div id="result" hidden>
+          <p class="total" id="total"></p>
+          <dl id="items"></dl>
+          <h3>Доступные тарифы</h3>
+          <dl id="comparison"></dl>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
+

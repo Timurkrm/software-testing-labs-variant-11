@@ -1,0 +1,13 @@
+test_ut_01_distance_accepts_comma (__main__.TripUnitTests.test_ut_01_distance_accepts_comma) ... ok
+test_ut_02_distance_rejects_fraction_of_meter (__main__.TripUnitTests.test_ut_02_distance_rejects_fraction_of_meter) ... ok
+test_ut_03_journey_sums_both_legs (__main__.TripUnitTests.test_ut_03_journey_sums_both_legs) ... ok
+test_ut_04_journey_rejects_invalid_passenger_count (__main__.TripUnitTests.test_ut_04_journey_rejects_invalid_passenger_count) ... ok
+test_ut_05_bill_add_keeps_original_immutable (__main__.TripUnitTests.test_ut_05_bill_add_keeps_original_immutable) ... ok
+test_ut_06_taxi_rounds_half_cent_up (__main__.TripUnitTests.test_ut_06_taxi_rounds_half_cent_up) ... ok
+test_ut_07_taxi_rejects_fifth_passenger (__main__.TripUnitTests.test_ut_07_taxi_rejects_fifth_passenger) ... ok
+test_ut_08_shuttle_charges_seats_and_night (__main__.TripUnitTests.test_ut_08_shuttle_charges_seats_and_night) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK

@@ -1,0 +1,88 @@
+[
+  {
+    "id": "IN-01",
+    "setup": "km 19,5 → pax 6 → choose van web → show",
+    "expected": [
+      19500,
+      6,
+      "van",
+      "web",
+      true,
+      [
+        "1059.50"
+      ]
+    ],
+    "observed": [
+      19500,
+      6,
+      "van",
+      "web",
+      true,
+      [
+        "1059.50"
+      ]
+    ],
+    "passed": true
+  },
+  {
+    "id": "IN-02",
+    "setup": "pax 6 → choose van web → compare",
+    "expected": [
+      [
+        "Шаттл",
+        "685.00"
+      ],
+      [
+        "Минивэн",
+        "786.50"
+      ]
+    ],
+    "observed": [
+      [
+        "Шаттл",
+        "685.00"
+      ],
+      [
+        "Минивэн",
+        "786.50"
+      ]
+    ],
+    "passed": true
+  },
+  {
+    "id": "IN-03",
+    "setup": "bags 25 → show",
+    "expected": [
+      2,
+      true,
+      [
+        "479.50"
+      ]
+    ],
+    "observed": [
+      2,
+      true,
+      [
+        "479.50"
+      ]
+    ],
+    "passed": true
+  },
+  {
+    "id": "IN-04",
+    "setup": "pax 5 → show → choose shuttle desk → show",
+    "expected": [
+      true,
+      [
+        "547.50"
+      ]
+    ],
+    "observed": [
+      true,
+      [
+        "547.50"
+      ]
+    ],
+    "passed": true
+  }
+]

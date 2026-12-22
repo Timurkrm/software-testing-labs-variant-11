@@ -1,0 +1,31 @@
+[
+  {
+    "id": "AT-01",
+    "setup": "Два вызова show с одинаковыми данными в одном процессе",
+    "args": [],
+    "commands": ["show", "show", "quit"],
+    "expected": ["479.50", "479.50"]
+  },
+  {
+    "id": "AT-02",
+    "setup": "Пересчёт после смены пути, числа пассажиров, тарифа и канала",
+    "args": [],
+    "commands": ["show", "km 19,5", "pax 6", "choose van web", "show", "quit"],
+    "expected": ["479.50", "1059.50"]
+  },
+  {
+    "id": "AT-03",
+    "setup": "20 км в обе стороны суммарно, ночной режим, оформление через интернет",
+    "args": ["--back-km", "7.5", "--night"],
+    "commands": ["choose taxi web", "show", "quit"],
+    "expected": ["821.00"]
+  },
+  {
+    "id": "AT-04",
+    "setup": "Пять минут ожидания, тариф taxi/desk",
+    "args": ["--wait", "5"],
+    "commands": ["show", "quit"],
+    "expected": ["472.50"]
+  }
+]
+
